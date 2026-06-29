@@ -1,0 +1,158 @@
+/* Paleta de Cores Fortnite: Roxo, Azul Elétrico e Preto */
+body {
+    font-family: 'Impact', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #0b0712; /* Fundo super escuro */
+    color: #f1f1f1;
+    margin: 0;
+    padding: 0;
+    letter-spacing: 0.5px;
+}
+
+header {
+    background: linear-gradient(135deg, #18082c, #2b1055, #00f0ff);
+    padding: 40px 20px;
+    text-align: center;
+    border-bottom: 5px solid #ff007f; /* Linha rosa choque neon */
+}
+
+header h1 {
+    margin: 0;
+    font-size: 3.5rem;
+    text-transform: uppercase;
+    color: #ffffff;
+    text-shadow: 3px 3px 0px #2b1055, 6px 6px 0px #00f0ff;
+}
+
+header p {
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 1.2rem;
+    color: #00f0ff;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+nav {
+    background-color: #120c1f;
+    padding: 15px;
+    text-align: center;
+    border-bottom: 2px solid #2b1055;
+}
+
+nav a {
+    font-family: 'Segoe UI', sans-serif;
+    color: #ffffff;
+    text-decoration: none;
+    margin: 0 20px;
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #00f0ff; /* Muda para azul neon ao passar o mouse */
+}
+
+.container {
+    max-width: 850px;
+    margin: 40px auto;
+    padding: 0 20px;
+    font-family: 'Segoe UI', sans-serif; 
+}
+
+.post {
+    background-color: #160f24;
+    border: 2px solid #2b1055;
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 40px;
+    box-shadow: 0px 0px 15px rgba(0, 240, 255, 0.1);
+}
+
+.post h2 {
+    font-family: 'Impact', sans-serif;
+    font-size: 2rem;
+    color: #00f0ff;
+    text-transform: uppercase;
+    margin-top: 0;
+}
+
+.post-meta {
+    font-size: 0.85rem;
+    color: #ff007f;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.post img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    border: 2px solid #00f0ff;
+    margin: 15px 0;
+}
+
+.post p {
+    line-height: 1.6;
+    color: #e0e0e0;
+    font-size: 1.1rem;
+}
+
+.badge {
+    background-color: #ff007f;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background-color: #07040b;
+    color: #7597de;
+    font-size: 0.9rem;
+    border-top: 2px solid #2b1055;
+}
+/* Container para alinhar os botões lado a lado */
+.reacoes {
+    display: flex;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+/* Estilo Base dos Botões */
+.botao-like, .botao-dislike {
+    background-color: #2b1055;
+    color: white;
+    border: 2px solid #00f0ff;
+    padding: 10px 20px;
+    font-size: 1.1rem;
+    font-family: 'Segoe UI', sans-serif;
+    font-weight: bold;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: transform 0.2s, background-color 0.2s;
+}
+
+/* Efeito ao passar o mouse */
+.botao-like:hover {
+    background-color: #ff007f; /* Rosa choque */
+    transform: scale(1.05);
+}
+
+.botao-dislike:hover {
+    background-color: #551010; /* Vermelho escuro para o Dislike */
+    transform: scale(1.05);
+}
+
+/* Estilo dos números dentro dos botões */
+.botao-like span, .botao-dislike span {
+    margin-left: 8px;
+    background-color: #0b0712;
+    padding: 2px 8px;
+    border-radius: 10px;
+    color: #00f0ff;
+}
+   
